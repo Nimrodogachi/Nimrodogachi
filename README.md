@@ -49,6 +49,12 @@ A second runnable work sample with 30 fictional scenarios for consent, suppressi
 
 These are educational tools and fictional demonstrations, not paid-client case studies or performance claims.
 
+## Paid retention resources
+
+[**Second-Purchase Experiment Kit →**](https://contra.com/products/sV78AmWC-second-purchase-experiment-kit) **US$19, one-time purchase.**
+
+Plan a focused second-purchase experiment with evidence and planning worksheets, three conditional email examples, a results log and a brief QA checklist. Includes an editable DOCX and PDF reference. Document kit only; no software, integrations, setup services or guaranteed results.
+
 ## How I can help
 
 Scoped Klaviyo flow audits, post-purchase email copy, lifecycle specifications and pre-launch QA for Shopify/DTC brands and agencies. Deliverables start with a defined question, documented assumptions and a clear handoff.
