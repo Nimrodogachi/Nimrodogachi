@@ -55,6 +55,15 @@ These are educational tools and fictional demonstrations, not paid-client case s
 
 Plan a focused second-purchase experiment with evidence and planning worksheets, three conditional email examples, a results log and a brief QA checklist. Includes an editable DOCX and PDF reference. Document kit only; no software, integrations, setup services or guaranteed results.
 
+[**Campaign Change Check + Manual QA Pack →**](https://contra.com/products/pHQneoiW-campaign-change-check-manual-qa-pack) **US$29, one-time purchase; QA Pack included.**
+
+- **Local browser app:** compares supplied HTML/text source, exact input bytes and separately entered subject, preheader and optional offer/code. Exports TXT/JSON reports.
+- **Separate manual workbook:** records checks, evidence, defects, fixes, retests and the final decision. App results are not imported automatically.
+
+HTML inventories are partial and best effort. No inbox rendering, live-link or redirect checks, delivery testing or email-platform integration. The app cannot confirm that supplied source is the actual outgoing send. Inspect reports before sharing; they may retain sensitive metadata or resource values.
+
+Owner-reported operation is confirmed; independent buyer testing and comprehensive browser validation remain outstanding. Paid internal-use product, not an open-source release. One-business licensing permits internal agency client reviews, not redistribution. No ongoing support or promised upgrades. The US$19 Experiment Kit above is separate; you do not need both. See the product page for included files and full terms.
+
 ## How I can help
 
 Scoped Klaviyo flow audits, post-purchase email copy, lifecycle specifications and pre-launch QA for Shopify/DTC brands and agencies. Deliverables start with a defined question, documented assumptions and a clear handoff.
