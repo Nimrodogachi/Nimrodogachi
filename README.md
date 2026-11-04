@@ -64,6 +64,22 @@ HTML inventories are partial and best effort. No inbox rendering, live-link or r
 
 Owner-reported operation is confirmed; independent buyer testing and comprehensive browser validation remain outstanding. Paid internal-use product, not an open-source release. One-business licensing permits internal agency client reviews, not redistribution. No ongoing support or promised upgrades. The US$19 Experiment Kit above is separate; you do not need both. See the product page for included files and full terms.
 
+## More downloadable browser tools
+
+These are separate, early-version products. Each is a one-time purchase with a ZIP containing the standalone HTML tool, instructions and fictional examples. Read the full contents, limitations and terms on the relevant Contra listing before buying. Independent all-browser/device certification is not claimed.
+
+[**Market Tally — Local Stock & Sales Tool →**](https://contra.com/products/PmVqas8Z-market-tally-local-stock-and-sales-tool) **US$9.**
+
+Record stock and entered sales locally in your browser. Export reports and save or restore JSON backups. Single-browser, single-tab use. Browser storage can fail: keep separate records and independently verify backups. Sales value is not verified money received. No payment collection or cloud backup.
+
+[**Reorder Window — Historical Repeat-Order Analysis →**](https://contra.com/products/1Lke0Max-reorder-window-historical-repeat-order-analysis) **US$9.**
+
+Explore observed second-purchase intervals and customer cohorts from a supported order CSV. Narrow input rules; reconcile counts and totals manually. Historical analysis, not a prediction of the best send time or proof of marketing consent. No Shopify/Klaviyo integration.
+
+[**FitCheck — Job-Post Manual Review Aid →**](https://contra.com/products/7NUElGSR-fit-check-job-post-manual-review-aid) **US$5.**
+
+Compare text-pattern findings in a job or gig description with constraints you enter, then review the full vacancy yourself. Can miss restrictions, unusual wording and scams. Not an eligibility or employer-legitimacy guarantee. Time calculations use fixed offsets; verify timezone and daylight-saving details. Saved rules can be lost. No automatic applications.
+
 ## How I can help
 
 Scoped Klaviyo flow audits, post-purchase email copy, lifecycle specifications and pre-launch QA for Shopify/DTC brands and agencies. Deliverables start with a defined question, documented assumptions and a clear handoff.
