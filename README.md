@@ -4,7 +4,7 @@
 **Lifecycle marketing, CRM and retention for DTC brands.**
 
 
-I’m the founder of **Repeat Foundry**, based in Nairobi, Kenya. My work focuses on helping brands earn the next purchase through useful customer communication and clear lifecycle journeys.
+I’m the founder of **Repeat Foundry**, based in Eldoret, Kenya. My work focuses on helping brands earn the next purchase through useful customer communication and clear lifecycle journeys.
 
 
 ## What I focus on
